@@ -1,0 +1,25 @@
+{
+  "id": "duckduckgo-search",
+  "name": "DuckDuckGo Search",
+  "description": "Adds a duckduckgo_search agent tool backed by DuckDuckGo Instant Answer plus web/news search.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "userAgent": {
+        "type": "string",
+        "description": "Optional User-Agent header override for DuckDuckGo requests."
+      },
+      "timeoutMs": {
+        "type": "number",
+        "minimum": 1,
+        "description": "HTTP timeout in milliseconds for upstream DuckDuckGo requests."
+      },
+      "locale": {
+        "type": "string",
+        "description": "Optional DuckDuckGo locale such as en-us."
+      }
+    }
+  }
+}

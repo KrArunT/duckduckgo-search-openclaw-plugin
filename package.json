@@ -1,0 +1,18 @@
+{
+  "name": "duckduckgo-search",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Workspace-local OpenClaw plugin that adds DuckDuckGo instant, web, and news search.",
+  "dependencies": {
+    "duck-duck-scrape": "^2.2.7"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "duck-duck-scrape": "^2.2.7"
+  }
+}
